@@ -166,7 +166,7 @@
 
   # Logitech receiver / Solaar
   hardware.logitech.wireless.enable = true;
-  hardware.logitech.wireless.enableGraphical = true;
+  programs.solaar.enable = true;
 
   ## Audio ----
   services.pulseaudio.enable = false;
@@ -176,7 +176,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 
   services.gvfs.enable = true;
@@ -333,7 +332,7 @@
 
     # Media and Entertainment
     brave
-    floorp-bin
+    librewolf
     calibre
     discord
     gpu-screen-recorder

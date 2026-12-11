@@ -264,7 +264,7 @@
     act
     alejandra
     android-studio
-    awscli
+    awscli2
     clang
     clippy
     deadnix

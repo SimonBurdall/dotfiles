@@ -166,7 +166,7 @@ hl.bind("CTRL + Space", hl.dsp.exec_cmd("~/.config/rofi/launch.sh"))
 
 -- App shortcuts
 hl.bind(mod .. " + 6", hl.dsp.exec_cmd("spotify"))
-hl.bind(mod .. " + 7", hl.dsp.exec_cmd("floorp"))
+hl.bind(mod .. " + 7", hl.dsp.exec_cmd("librewolf"))
 hl.bind(mod .. " + 8", hl.dsp.exec_cmd("discord"))
 hl.bind(mod .. " + 9", hl.dsp.exec_cmd("steam"))
 hl.bind(mod .. " + 0", hl.dsp.exec_cmd("obsidian"))
@@ -174,7 +174,7 @@ hl.bind(mod .. " + minus", hl.dsp.exec_cmd("keepassxc"))
 
 -- Moonlander app shortcuts
 hl.bind(moon .. " + h", hl.dsp.exec_cmd("spotify"))
-hl.bind(moon .. " + j", hl.dsp.exec_cmd("floorp"))
+hl.bind(moon .. " + j", hl.dsp.exec_cmd("librewolf"))
 hl.bind(moon .. " + k", hl.dsp.exec_cmd("discord"))
 hl.bind(moon .. " + l", hl.dsp.exec_cmd("steam"))
 hl.bind(moon .. " + semicolon", hl.dsp.exec_cmd("obsidian"))
